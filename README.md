@@ -80,11 +80,3 @@ Employee Management
 5. Delete Employee
 ```
 
-## Learning Outcomes
-
-* JDBC connectivity
-* PreparedStatement usage
-* CRUD operations
-* Oracle Database integration
-* DAO Design Pattern
-* Exception Handling in Java
